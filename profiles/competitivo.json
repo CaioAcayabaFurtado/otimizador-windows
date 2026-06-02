@@ -1,0 +1,23 @@
+{
+  "id": "competitivo",
+  "descricao": "Perfil competitivo para FPS (subset seguro + opcionais marcados).",
+  "tweaks": [
+    "gpu.disable_mpo",
+    "gpu.hags",
+    "power.ultimate_plan",
+    "network.autotuning_normal",
+    "network.nonbesteffortlimit",
+    "disk.hibernate_off",
+    "io.win32_priority_separation",
+    "power.power_throttling_off",
+    "ntfs.memory_usage",
+    "game.game_dvr_fse",
+    "memory.large_system_cache"
+  ],
+  "optionalTweaks": [
+    "startup.recoveryenabled",
+    "startup.bootmenupolicy",
+    "power.disable_dynamic_ticks",
+    "network.disable_lso"
+  ]
+}
